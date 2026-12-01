@@ -1,8 +1,8 @@
 <Project Sdk="Microsoft.NET.Sdk">
 
 	<PropertyGroup>
-		<TargetFrameworks>net10.0;net9.0;net8.0;net48</TargetFrameworks>
-		<VersionPrefix>9.0.7</VersionPrefix>
+		<TargetFrameworks>net11.0;net10.0;net48</TargetFrameworks>
+		<VersionPrefix>10.0.0</VersionPrefix>
 		<VersionSuffix></VersionSuffix>
 		<IsPackable>true</IsPackable>
 		<Description>gRPC Real Time Receiver for Analogy Log Viewer</Description>
@@ -40,7 +40,7 @@
 		<PackageReference Include="Microsoft.Extensions.Logging" />
 		<PackageReference Include="Microsoft.Extensions.Logging.Abstractions" />
 	</ItemGroup>
-	<ItemGroup Condition=" '$(TargetFramework)' == 'net8.0' or '$(TargetFramework)' == 'net9.0' or '$(TargetFramework)' == 'net10.0'">
+	<ItemGroup Condition=" '$(TargetFramework)' == 'net11.0' or '$(TargetFramework)' == 'net10.0'">
 		<PackageReference Include="Grpc.AspNetCore" />	
 	</ItemGroup>
 

@@ -15,7 +15,7 @@ namespace Analogy.LogViewer.gRPC.WinForms
 #if NET
         public override IEnumerable<IAnalogyDataProvider> DataProviders { get; set; } = new List<IAnalogyDataProvider> { new gRPCServerClientWinForms(), new GRPCSelfHosting() };
 #else
-        public  override IEnumerable<IAnalogyDataProvider> DataProviders { get; set; } = new List<IAnalogyDataProvider> { new gRPCServerClientWinForms() };
+        public override IEnumerable<IAnalogyDataProvider> DataProviders { get; set; } = new List<IAnalogyDataProvider> { new gRPCServerClientWinForms() };
 #endif
 
         public Image? GetDataFactorySmallImage(Guid componentId)
@@ -23,7 +23,7 @@ namespace Analogy.LogViewer.gRPC.WinForms
             return Resources.gRPC16x16;
         }
 
-        public Image? GetDataFacoryLargeImage(Guid componentId)
+        public Image? GetDataFactoryLargeImage(Guid componentId)
         {
             return Resources.gRPC32x32;
         }
