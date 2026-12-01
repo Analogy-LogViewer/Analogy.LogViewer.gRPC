@@ -1,4 +1,6 @@
-﻿namespace Analogy.LogViewer.gRPC
+﻿using System.Text.Json.Serialization;
+
+namespace Analogy.LogViewer.gRPC
 {
     public class GRPCSettings
     {
@@ -10,5 +12,10 @@
             GRPCAddress = "http://localhost:6000";
             SelfHostingServerPort = 7000;
         }
+    }
+
+    [JsonSerializable(typeof(GRPCSettings))]
+    internal partial class GRPCSettingsJsonSerializerContext : JsonSerializerContext
+    {
     }
 }

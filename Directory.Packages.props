@@ -5,10 +5,10 @@
   </PropertyGroup>
   <ItemGroup>
     <PackageVersion Include="Analogy.LogServer.Clients" Version="10.0.0" />
-    <PackageVersion Include="Analogy.LogViewer.gRPC" Version="9.0.7" />
+    <PackageVersion Include="Analogy.LogViewer.gRPC" Version="10.0.0" />
     <PackageVersion Include="Analogy.LogViewer.Interfaces" Version="10.0.0" />
     <PackageVersion Include="Analogy.LogViewer.Interfaces.WinForms" Version="10.0.0" />
-    <PackageVersion Include="Analogy.LogViewer.Template" Version="10.0.0" />
+    <PackageVersion Include="Analogy.LogViewer.Template" Version="10.0.0.1" />
     <PackageVersion Include="Analogy.LogViewer.Template.WinForms" Version="10.0.0" />
     <PackageVersion Include="coverlet.collector" Version="10.1.1" />
     <PackageVersion Include="Grpc.AspNetCore" Version="2.85.0" />

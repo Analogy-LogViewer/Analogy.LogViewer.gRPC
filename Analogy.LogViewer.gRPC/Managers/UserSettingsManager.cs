@@ -2,6 +2,7 @@
 using Microsoft.Extensions.Logging;
 using System;
 using System.IO;
+using System.Text.Json;
 
 namespace Analogy.LogViewer.gRPC.Managers
 {
@@ -20,7 +21,7 @@ namespace Analogy.LogViewer.gRPC.Managers
                 try
                 {
                     string data = File.ReadAllText(GRPCFileSetting);
-                    Settings = System.Text.Json.JsonSerializer.Deserialize<GRPCSettings>(data);
+                    Settings = JsonSerializer.Deserialize(data, GRPCSettingsJsonSerializerContext.Default.GRPCSettings) ?? new GRPCSettings();
                 }
                 catch (Exception ex)
                 {
@@ -37,7 +38,7 @@ namespace Analogy.LogViewer.gRPC.Managers
         {
             try
             {
-                File.WriteAllText(GRPCFileSetting, System.Text.Json.JsonSerializer.Serialize(Settings));
+                File.WriteAllText(GRPCFileSetting, JsonSerializer.Serialize(Settings, GRPCSettingsJsonSerializerContext.Default.GRPCSettings));
             }
             catch (Exception ex)
             {
