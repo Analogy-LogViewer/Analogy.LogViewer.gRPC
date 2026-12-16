@@ -2,7 +2,7 @@
 
 	<PropertyGroup>
 		<TargetFrameworks>net11.0;net10.0;net48</TargetFrameworks>
-		<VersionPrefix>10.0.0.1</VersionPrefix>
+		<VersionPrefix>10.0.2</VersionPrefix>
 		<VersionSuffix></VersionSuffix>
 		<IsPackable>true</IsPackable>
 		<Description>gRPC Real Time Receiver for Analogy Log Viewer</Description>
@@ -12,7 +12,7 @@
 		<PackageId>Analogy.LogViewer.gRPC</PackageId>
 		<GeneratePackageOnBuild>true</GeneratePackageOnBuild>
 		<Authors>Lior Banai</Authors>
-		<Copyright>Lior Banai 2020-2026</Copyright>
+		<Copyright>Lior Banai 2020-2027</Copyright>
 		<Company>Analogy.LogViewer</Company>
 		<NeutralLanguage>en-US</NeutralLanguage>
 		<RepositoryUrl>https://github.com/Analogy-LogViewer/Analogy.LogViewer.gRPC</RepositoryUrl>
