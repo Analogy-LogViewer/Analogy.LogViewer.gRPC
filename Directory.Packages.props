@@ -5,7 +5,7 @@
   </PropertyGroup>
   <ItemGroup>
     <PackageVersion Include="Analogy.LogServer.Clients" Version="10.0.2" />
-    <PackageVersion Include="Analogy.LogViewer.gRPC" Version="10.0.0.1" />
+    <PackageVersion Include="Analogy.LogViewer.gRPC" Version="10.0.2" />
     <PackageVersion Include="Analogy.LogViewer.Interfaces" Version="10.0.2" />
     <PackageVersion Include="Analogy.LogViewer.Interfaces.WinForms" Version="10.0.2" />
     <PackageVersion Include="Analogy.LogViewer.Template" Version="10.0.2" />
